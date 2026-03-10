@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:events.purdue.edu)",
+      "WebFetch(domain:www.cs.purdue.edu)",
+      "WebFetch(domain:www.purdue.edu)",
+      "WebSearch",
+      "WebFetch(domain:business.purdue.edu)",
+      "WebFetch(domain:polytechnic.purdue.edu)"
+    ]
+  }
+}
